@@ -1,0 +1,37 @@
+
+# Environment dan rahasia
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
+
+# Dependency
+**/vendor/
+**/node_modules/
+
+# Cache
+**/.phpunit.result.cache
+**/.phpunit.cache/
+**/storage/logs/*
+**/storage/framework/cache/*
+**/storage/framework/sessions/*
+**/storage/framework/views/*
+
+# Build
+**/public/build/
+**/public/hot
+**/public/storage
+
+# IDE
+**/.idea/
+**/.vscode/
+**/.fleet/
+**/.nova/
+**/.zed/
+
+# Temporary files
+**/npm-debug.log
+**/yarn-error.log
+**/auth.json
+.DS_Store
+Thumbs.db
